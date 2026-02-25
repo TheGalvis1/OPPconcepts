@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="OPPconcepts.Backend/OPPconcepts.Backend.csproj" Id="5d5c9daa-193b-4faf-8675-f25ba3ff1c8e" />
+  <Project Path="OPPconceptsFrontend/OPPconceptsFrontend.csproj" Id="25a33ee9-f375-4f7f-ac71-0ad9a89841b9" />
+</Solution>
